@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.40](https://github.com/MattKobayashi/nbnchecker/compare/v1.6.39...v1.6.40) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update dependency fastapi to v0.165.1 ([#600](https://github.com/MattKobayashi/nbnchecker/issues/600)) ([8da80e0](https://github.com/MattKobayashi/nbnchecker/commit/8da80e0253b68ccc57ba62274c9b8599d0ab2a79))
+
 ## [1.6.39](https://github.com/MattKobayashi/nbnchecker/compare/v1.6.38...v1.6.39) (2026-11-19)
 
 
