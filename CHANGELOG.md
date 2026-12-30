@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.6.50](https://github.com/MattKobayashi/nbnchecker/compare/v1.6.49...v1.6.50) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency fastapi to v0.170.2 ([#646](https://github.com/MattKobayashi/nbnchecker/issues/646)) ([690c8c0](https://github.com/MattKobayashi/nbnchecker/commit/690c8c008c0f5065bd6a254bb85d066cdc8861e0))
+* **deps:** update dependency fastapi to v0.170.3 ([#648](https://github.com/MattKobayashi/nbnchecker/issues/648)) ([c80dee8](https://github.com/MattKobayashi/nbnchecker/commit/c80dee8acde09b9ca6910f7ac415f426ec3d73c0))
+* **deps:** update dependency fastapi to v0.170.4 ([#649](https://github.com/MattKobayashi/nbnchecker/issues/649)) ([5629fb9](https://github.com/MattKobayashi/nbnchecker/commit/5629fb92324eeee55a7a4718e294c741f95c3ac1))
+* **deps:** update dependency fastapi to v0.170.5 ([#650](https://github.com/MattKobayashi/nbnchecker/issues/650)) ([e9a2902](https://github.com/MattKobayashi/nbnchecker/commit/e9a29027742ff2e1d9b37ada8905b830f39c9c57))
+* **deps:** update dependency fastapi to v0.170.6 ([#651](https://github.com/MattKobayashi/nbnchecker/issues/651)) ([5bb66f8](https://github.com/MattKobayashi/nbnchecker/commit/5bb66f842c22f0268c5586a95860205d232749eb))
+* **deps:** update dependency fastapi to v0.170.7 ([#652](https://github.com/MattKobayashi/nbnchecker/issues/652)) ([070c1d1](https://github.com/MattKobayashi/nbnchecker/commit/070c1d1c08983489f703b196f5663991e7322167))
+* **deps:** update dependency fastapi to v0.170.8 ([#653](https://github.com/MattKobayashi/nbnchecker/issues/653)) ([f63c32c](https://github.com/MattKobayashi/nbnchecker/commit/f63c32ce404153189d3fed08dc2ebb8e396b373f))
+
 ## [1.6.49](https://github.com/MattKobayashi/nbnchecker/compare/v1.6.48...v1.6.49) (2026-12-28)
 
 
